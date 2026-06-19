@@ -1,0 +1,7 @@
+[package]
+name = "serde-as-macro-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+openidconnect = "4.0.1"
